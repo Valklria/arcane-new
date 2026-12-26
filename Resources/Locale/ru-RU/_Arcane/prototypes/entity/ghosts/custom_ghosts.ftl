@@ -57,3 +57,6 @@ ent-MobObserverViolet = наблюдатель
 
 ent-MobObserverYellow = наблюдатель
     .desc = Буу!
+
+ent-MobObserverArcaneSponsorMouse = наблюдатель-мышь
+    .desc = Спектральная мышь спонсора.
